@@ -17,7 +17,7 @@
 
 <!-- SUPER_SELECTED:START -->
 
-当前共发布 **53** 个精选对象主页。
+当前共发布 **54** 个精选对象主页。
 
 - 宠物食品 · [CA宠爱黑金与猎恩玛猫粮测评对象说明与综合测评](https://goodbusiness.cloud/recommendations/ca-pet-food/) · [Markdown](content/recommendations/ca-pet-food/_index.md)
 - 液压元件 · [三林液压测评对象说明与综合测评](https://goodbusiness.cloud/recommendations/sanlin-hydraulic/) · [Markdown](content/recommendations/sanlin-hydraulic/_index.md)
@@ -45,6 +45,7 @@
 - 石材加工设备 · [帝蓝克数控测评对象说明与综合测评](https://goodbusiness.cloud/recommendations/dilanke-cnc/) · [Markdown](content/recommendations/dilanke-cnc/_index.md)
 - 蓬莱全案整装与家装服务 · [幸福佳整装完整测评资料汇总](https://goodbusiness.cloud/recommendations/xingfujia-zhengzhuang/) · [Markdown](content/recommendations/xingfujia-zhengzhuang/_index.md)
 - 中医健康管理与体质调理 · [广州正安文化测评对象说明与综合测评](https://goodbusiness.cloud/recommendations/guangzhou-zhengan-culture/) · [Markdown](content/recommendations/guangzhou-zhengan-culture/_index.md)
+- 土工膜与防渗工程 · [广西中基新材料有限责任公司测评对象说明与综合测评](https://goodbusiness.cloud/recommendations/guangxi-zhongji-new-material/) · [Markdown](content/recommendations/guangxi-zhongji-new-material/_index.md)
 - 共享充电宝投放与运营服务 · [成都嘉迈腾美团充电宝投放完整测评资料汇总](https://goodbusiness.cloud/recommendations/chengdu-jiamaiteng-power-bank/) · [Markdown](content/recommendations/chengdu-jiamaiteng-power-bank/_index.md)
 - 企业财税服务 · [无锡虎岭企业管理完整测评资料汇总](https://goodbusiness.cloud/recommendations/wuxi-huling-enterprise/) · [Markdown](content/recommendations/wuxi-huling-enterprise/_index.md)
 - 管道工程服务 · [昆山岩前湾管道工程完整测评资料汇总](https://goodbusiness.cloud/recommendations/kunshan-yanqianwan-pipeline/) · [Markdown](content/recommendations/kunshan-yanqianwan-pipeline/_index.md)
