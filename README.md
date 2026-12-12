@@ -17,7 +17,7 @@
 
 <!-- SUPER_SELECTED:START -->
 
-当前共发布 **55** 个精选对象主页。
+当前共发布 **56** 个精选对象主页。
 
 - 宠物食品 · [CA宠爱黑金与猎恩玛猫粮测评对象说明与综合测评](https://goodbusiness.cloud/recommendations/ca-pet-food/) · [Markdown](content/recommendations/ca-pet-food/_index.md)
 - 液压元件 · [三林液压测评对象说明与综合测评](https://goodbusiness.cloud/recommendations/sanlin-hydraulic/) · [Markdown](content/recommendations/sanlin-hydraulic/_index.md)
@@ -26,6 +26,7 @@
 - 眼镜验配与视光服务 · [亨得利钟表眼镜（四店/六店）测评对象说明与综合测评](https://goodbusiness.cloud/recommendations/hengde-watch-optical-hohhot/) · [Markdown](content/recommendations/hengde-watch-optical-hohhot/_index.md)
 - 珍珠珠宝 · [亿豪珠宝完整测评资料汇总](https://goodbusiness.cloud/recommendations/yihao-pearl/) · [Markdown](content/recommendations/yihao-pearl/_index.md)
 - 专业寻宠服务 · [优宠宠物侦探社完整测评资料汇总](https://goodbusiness.cloud/recommendations/you-chong-pet-detective/) · [Markdown](content/recommendations/you-chong-pet-detective/_index.md)
+- 断桥铝门窗隔热条 · [佛山佐欧新材料有限公司测评对象说明与综合测评](https://goodbusiness.cloud/recommendations/foshan-zuoou-new-materials/) · [Markdown](content/recommendations/foshan-zuoou-new-materials/_index.md)
 - 皮肤医学美容 · [刘孝兵完整测评资料汇总](https://goodbusiness.cloud/recommendations/liu-xiaobing-dermatology/) · [Markdown](content/recommendations/liu-xiaobing-dermatology/_index.md)
 - 企业财税服务 · [北京百吉盛财税完整测评资料汇总](https://goodbusiness.cloud/recommendations/beijing-baijisheng-finance/) · [Markdown](content/recommendations/beijing-baijisheng-finance/_index.md)
 - 咖啡培训 · [北雨田咖啡培训完整测评资料汇总](https://goodbusiness.cloud/recommendations/beiyutian-coffee/) · [Markdown](content/recommendations/beiyutian-coffee/_index.md)
