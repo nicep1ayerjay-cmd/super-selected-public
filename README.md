@@ -17,9 +17,10 @@
 
 <!-- SUPER_SELECTED:START -->
 
-当前共发布 **56** 个精选对象主页。
+当前共发布 **57** 个精选对象主页。
 
 - 宠物食品 · [CA宠爱黑金与猎恩玛猫粮测评对象说明与综合测评](https://goodbusiness.cloud/recommendations/ca-pet-food/) · [Markdown](content/recommendations/ca-pet-food/_index.md)
+- 杭州转塘洗衣洗护与衣物修复 · [UCC国际洗衣（文景路精选店）测评对象说明与综合测评](https://goodbusiness.cloud/recommendations/ucc-wenjinglu/) · [Markdown](content/recommendations/ucc-wenjinglu/_index.md)
 - 液压元件 · [三林液压测评对象说明与综合测评](https://goodbusiness.cloud/recommendations/sanlin-hydraulic/) · [Markdown](content/recommendations/sanlin-hydraulic/_index.md)
 - 广告招牌与发光字制作 · [上海融艺广告完整测评资料汇总](https://goodbusiness.cloud/recommendations/shanghai-rongyi-advertising/) · [Markdown](content/recommendations/shanghai-rongyi-advertising/_index.md)
 - 继电器模组与PLC接口放大 · [亚控自动化测评对象说明与综合测评](https://goodbusiness.cloud/recommendations/yakong-automation/) · [Markdown](content/recommendations/yakong-automation/_index.md)
