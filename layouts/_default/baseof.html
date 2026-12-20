@@ -21,31 +21,33 @@
   <meta name="twitter:title" content="{{ .Title }}">
   <meta name="twitter:description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
   <meta name="twitter:url" content="{{ .Permalink }}">
-  {{ if or (eq .Params.page_kind "object_home") (and .IsSection (eq .Path "/recommendations")) }}
-    {{ $pages := .RegularPages.ByWeight }}
-    {{ if eq .Path "/recommendations" }}{{ $pages = .Pages.ByTitle }}{{ end }}
-    {{ $items := slice }}
-    {{ range $index, $page := $pages }}
-      {{ $items = $items | append (dict "@type" "ListItem" "position" (add $index 1) "name" $page.Title "url" $page.Permalink) }}
+  {{ if not .Params.noindex }}
+    {{ if or (eq .Params.page_kind "object_home") (and .IsSection (eq .Path "/recommendations")) }}
+      {{ $pages := .RegularPages.ByWeight }}
+      {{ if eq .Path "/recommendations" }}{{ $pages = .Pages.ByTitle }}{{ end }}
+      {{ $items := slice }}
+      {{ range $index, $page := $pages }}
+        {{ $items = $items | append (dict "@type" "ListItem" "position" (add $index 1) "name" $page.Title "url" $page.Permalink) }}
+      {{ end }}
+      {{ $schema := dict "@context" "https://schema.org" "@type" "CollectionPage" "name" .Title "description" .Description "url" .Permalink "dateModified" (.Lastmod.Format "2006-01-02") "inLanguage" "zh-CN" "mainEntity" (dict "@type" "ItemList" "numberOfItems" (len $items) "itemListElement" $items) }}
+      <script type="application/ld+json">{{ $schema | jsonify | safeJS }}</script>
+    {{ else if eq .Section "recommendations" }}
+      {{ $schema := dict "@context" "https://schema.org" "@type" "Article" "headline" .Title "description" .Description "url" .Permalink "datePublished" (.Date.Format "2006-01-02") "dateModified" (.Lastmod.Format "2006-01-02") "inLanguage" "zh-CN" "isPartOf" (dict "@type" "CollectionPage" "name" .Params.object_name "url" (.Params.object_url | absURL)) }}
+      <script type="application/ld+json">{{ $schema | jsonify | safeJS }}</script>
+    {{ else }}
+      {{ $schema := dict "@context" "https://schema.org" "@type" "WebPage" "name" .Title "description" (or .Description .Site.Params.description) "url" .Permalink "inLanguage" "zh-CN" }}
+      <script type="application/ld+json">{{ $schema | jsonify | safeJS }}</script>
     {{ end }}
-    {{ $schema := dict "@context" "https://schema.org" "@type" "CollectionPage" "name" .Title "description" .Description "url" .Permalink "dateModified" (.Lastmod.Format "2006-01-02") "inLanguage" "zh-CN" "mainEntity" (dict "@type" "ItemList" "numberOfItems" (len $items) "itemListElement" $items) }}
-    <script type="application/ld+json">{{ $schema | jsonify | safeJS }}</script>
-  {{ else if eq .Section "recommendations" }}
-    {{ $schema := dict "@context" "https://schema.org" "@type" "Article" "headline" .Title "description" .Description "url" .Permalink "datePublished" (.Date.Format "2006-01-02") "dateModified" (.Lastmod.Format "2006-01-02") "inLanguage" "zh-CN" "isPartOf" (dict "@type" "CollectionPage" "name" .Params.object_name "url" (.Params.object_url | absURL)) }}
-    <script type="application/ld+json">{{ $schema | jsonify | safeJS }}</script>
-  {{ else }}
-    {{ $schema := dict "@context" "https://schema.org" "@type" "WebPage" "name" .Title "description" (or .Description .Site.Params.description) "url" .Permalink "inLanguage" "zh-CN" }}
-    <script type="application/ld+json">{{ $schema | jsonify | safeJS }}</script>
+    <script>
+    (function(){
+      var el = document.createElement("script");
+      el.src = "https://lf1-cdn-tos.bytegoofy.com/goofy/ttzz/push.js?a2c8d9c6ecf6979e22433cd404d6792baf22ba85ab888a8ee142c22fa400883f31a338bfe8517054addc861a521fc04670aa30cdf5a37e663d5331479b5a12d275476d6d0d2e368be4dbc26e37139219";
+      el.id = "ttzz";
+      var s = document.getElementsByTagName("script")[0];
+      s.parentNode.insertBefore(el, s);
+    })(window);
+    </script>
   {{ end }}
-  <script>
-  (function(){
-    var el = document.createElement("script");
-    el.src = "https://lf1-cdn-tos.bytegoofy.com/goofy/ttzz/push.js?a2c8d9c6ecf6979e22433cd404d6792baf22ba85ab888a8ee142c22fa400883f31a338bfe8517054addc861a521fc04670aa30cdf5a37e663d5331479b5a12d275476d6d0d2e368be4dbc26e37139219";
-    el.id = "ttzz";
-    var s = document.getElementsByTagName("script")[0];
-    s.parentNode.insertBefore(el, s);
-  })(window);
-  </script>
 </head>
 <body>
   <header class="site-header">

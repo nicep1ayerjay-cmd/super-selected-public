@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>页面不存在｜{{ .Site.Title }}</title>
+  <link rel="stylesheet" href="{{ "css/style.css" | relURL }}">
+</head>
+<body>
+  <main class="wrap">
+    <header class="page-header">
+      <p class="eyebrow">404</p>
+      <h1>页面不存在</h1>
+      <p>你访问的地址可能已变更，或该页面已移除。</p>
+      <a class="button" href="{{ "/" | relURL }}">返回首页</a>
+    </header>
+  </main>
+</body>
+</html>

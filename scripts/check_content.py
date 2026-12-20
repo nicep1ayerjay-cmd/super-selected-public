@@ -78,9 +78,14 @@ def main() -> int:
         except ValueError as exc:
             errors.append(f"{path.relative_to(CONTENT)}: {exc}")
             continue
+        noindex = str(data.get("noindex", "")).lower() == "true"
         for field in REQUIRED:
+            if field == "categories" and noindex:
+                continue
             if not data.get(field):
                 errors.append(f"{path.relative_to(CONTENT)}: 缺少字段 {field}")
+        if noindex and (data.get("categories") or data.get("tags")):
+            errors.append(f"{path.relative_to(CONTENT)}: 受限页面不能加入公开分类或标签")
         title = str(data.get("title", "")).strip()
         if title in seen_titles:
             errors.append(f"{path.relative_to(CONTENT)}: 标题重复：{title}")

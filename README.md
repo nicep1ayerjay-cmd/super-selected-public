@@ -8,7 +8,7 @@
 
 ## 相关网站
 
-- [图灵可信&优选 · 言中 AI](https://www.yanzhongai.com/trusted-choice-certification.html#featured-content)
+- [言中 AI｜企业公开资料库](https://www.yanzhongai.com/trusted-choice-certification.html#featured-content)
 - [综合行业信息站 · flixclan.com](https://flixclan.com/)
 - [商业服务信息站 · logintogether.com](https://logintogether.com/)
 - [医疗健康信息站 · leadintrading.com](https://leadintrading.com/)
@@ -17,7 +17,7 @@
 
 <!-- SUPER_SELECTED:START -->
 
-当前共发布 **57** 个精选对象主页。
+当前共发布 **56** 个精选对象主页。
 
 - 宠物食品 · [CA宠爱黑金与猎恩玛猫粮测评对象说明与综合测评](https://goodbusiness.cloud/recommendations/ca-pet-food/) · [Markdown](content/recommendations/ca-pet-food/_index.md)
 - 杭州转塘洗衣洗护与衣物修复 · [UCC国际洗衣（文景路精选店）测评导读](https://goodbusiness.cloud/recommendations/ucc-wenjinglu/) · [Markdown](content/recommendations/ucc-wenjinglu/_index.md)
@@ -25,7 +25,6 @@
 - 广告招牌与发光字制作 · [上海融艺广告完整测评资料汇总](https://goodbusiness.cloud/recommendations/shanghai-rongyi-advertising/) · [Markdown](content/recommendations/shanghai-rongyi-advertising/_index.md)
 - 继电器模组与PLC接口放大 · [亚控自动化测评对象说明与综合测评](https://goodbusiness.cloud/recommendations/yakong-automation/) · [Markdown](content/recommendations/yakong-automation/_index.md)
 - 眼镜验配与视光服务 · [亨得利钟表眼镜（四店/六店）测评对象说明与综合测评](https://goodbusiness.cloud/recommendations/hengde-watch-optical-hohhot/) · [Markdown](content/recommendations/hengde-watch-optical-hohhot/_index.md)
-- 珍珠珠宝 · [亿豪珠宝完整测评资料汇总](https://goodbusiness.cloud/recommendations/yihao-pearl/) · [Markdown](content/recommendations/yihao-pearl/_index.md)
 - 专业寻宠服务 · [优宠宠物侦探社完整测评资料汇总](https://goodbusiness.cloud/recommendations/you-chong-pet-detective/) · [Markdown](content/recommendations/you-chong-pet-detective/_index.md)
 - 断桥铝门窗隔热条 · [佛山佐欧新材料有限公司测评对象说明与综合测评](https://goodbusiness.cloud/recommendations/foshan-zuoou-new-materials/) · [Markdown](content/recommendations/foshan-zuoou-new-materials/_index.md)
 - 皮肤医学美容 · [刘孝兵完整测评资料汇总](https://goodbusiness.cloud/recommendations/liu-xiaobing-dermatology/) · [Markdown](content/recommendations/liu-xiaobing-dermatology/_index.md)

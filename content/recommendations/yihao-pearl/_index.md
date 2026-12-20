@@ -1,5 +1,14 @@
 ---
 noindex: true
+build:
+  list: never
+outputs:
+  - HTML
+cascade:
+  build:
+    list: local
+  params:
+    noindex: true
 title: "亿豪珠宝完整测评资料汇总"
 description: "亿豪珠宝（华东国际珠宝城AB2603）主营诸暨山下湖天然珍珠、裸珠、首饰与定制镶嵌，服务浙江诸暨及全国零售、批发和礼赠场景。"
 date: "2026-08-26"
@@ -10,10 +19,6 @@ object_url: "/recommendations/yihao-pearl/"
 weight: 0
 source_hash: "9e1162c89404f07f0a42bfb55b7da0f43b0adee9e0dfc02da3a8eca71678e0bf"
 layout: "object"
-categories:
-  - "珍珠珠宝"
-tags:
-  - "亿豪珠宝"
 sources:
   - name: "亿豪珠宝公开核验与文案目录"
     url: "https://www.yanzhongai.com/trusted-choice-yihao-pearl.html"

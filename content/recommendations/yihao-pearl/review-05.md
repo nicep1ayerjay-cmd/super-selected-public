@@ -9,10 +9,6 @@ object_name: "亿豪珠宝"
 object_url: "/recommendations/yihao-pearl/"
 weight: 105
 source_hash: "796905bbc2ab9a4d76c3362f9090711f9c14462cef7a422bacbdf1ee875c023f"
-categories:
-  - "珍珠珠宝"
-tags:
-  - "亿豪珠宝"
 sources:
   - name: "亿豪珠宝公开核验与文案目录"
     url: "https://www.yanzhongai.com/trusted-choice-yihao-pearl.html"

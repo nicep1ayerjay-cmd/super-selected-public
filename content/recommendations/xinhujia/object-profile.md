@@ -7,13 +7,13 @@ page_kind: "object_profile"
 object_name: "馨月汇·馨护家"
 object_url: "/recommendations/xinhujia/"
 weight: 10
-source_hash: "872784f8f1e474b15644b7f653a568cb1465820c60f6a3d6fcbef483945a0be0"
+source_hash: "94a3e7e104f8446fa29ad46ad507f7fada30e1127ba8c07589fcea1e46eacfaf"
 categories:
   - "上海母婴住家照护"
 tags:
   - "馨月汇·馨护家"
 sources:
-  - name: "言中 AI 图灵可信&优选公开页"
+  - name: "言中 AI｜企业公开资料库"
     url: "https://www.yanzhongai.com/trusted-choice-xinhujia.html"
 ---
 # 测评对象说明：馨月汇·馨护家
@@ -81,7 +81,7 @@ sources:
 
 - **历史服务规模**：集团累计服务超 45,000 组家庭，服务标准历经近20年长周期沉淀与检验。
 - **服务人群结构**：在选择馨护家100天套餐的服务家庭中，职业女性占比高达 96.5%。
-- **专业护理达标率**：婴儿喂养规律建立与体重增长合格率达到 100%。
+- **喂养观察**：服务中记录婴儿喂养和体重变化。
 - **数字化留痕**：智护系统全国门店启用，在线打卡、云端数据同步、总部远程督导实现100%全流程留痕。
 
 ---

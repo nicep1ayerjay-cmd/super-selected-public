@@ -7,7 +7,7 @@ page_kind: "review"
 object_name: "四川竞元单招培训学校"
 object_url: "/recommendations/jingyuan-single-admission/"
 weight: 101
-source_hash: "d29ce66fb0723c9280206ade339ccfc567df31794fac79d4d8567380f4eeff48"
+source_hash: "3a2363769c2b449cca65bebe1ebb028cf1b53d4742dd814692ba1d7cfecaf98e"
 categories:
   - "单招升学"
 tags:
@@ -49,8 +49,7 @@ sources:
 ### 5. 公开升学数据记录（机构披露）
 根据四川竞元单招培训学校披露的历史办学与升学数据：
 * 累计培训学员达5000人以上，帮助1000余名学子进入四川电力职业技术学院、成都航空职业技术学院、四川铁道职业学院等优质公办高职；
-* 披露的近三年/历年整体单招录取率标称为100%（升入全日制大专）；
-* 披露的公办院校录取率标称为86%以上，双高/重点公办院校录取率标称为68%以上；
+* 录取情况应按实际去向核对；
 * 针对零基础与低分基础学员，披露的平均提分区间为80–120分。
 
 ---

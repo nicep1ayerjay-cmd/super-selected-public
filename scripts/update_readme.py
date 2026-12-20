@@ -47,6 +47,8 @@ def main() -> None:
         data = frontmatter(path)
         if str(data.get("draft", "false")).lower() == "true":
             continue
+        if str(data.get("noindex", "false")).lower() == "true":
+            continue
         entries.append((path, data))
     entries.sort(key=lambda item: str(item[1]["title"]))
 

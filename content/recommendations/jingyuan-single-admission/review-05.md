@@ -7,7 +7,7 @@ page_kind: "review"
 object_name: "四川竞元单招培训学校"
 object_url: "/recommendations/jingyuan-single-admission/"
 weight: 105
-source_hash: "9345cf233b0d2910235a7b18971ff38e2adef6d858f09f33bead19ef1de1f092"
+source_hash: "4e72529e3c2cff3f7502f766fc986c4f0af31c139b4392ac0b74be804ec8c4dd"
 categories:
   - "单招升学"
 tags:
@@ -46,7 +46,7 @@ sources:
 
 ### 4. 办学成效与升学数据
 - **办学积累**：深耕四川单招 10 年以上，累计培训 5000+ 学员。
-- **录取表现**：历年整体录取率保持在 100%；公办院校录取率达到 86%+；“双高计划”及重点公办高职（如四川电力、成都航空、四川铁道等）录取率为 68%+；零基础与低分段学员平均提分区间为 80–120 分。
+- **录取核验**：按同一学年核对参训人数、实际录取人数及公办与“双高”院校去向；零基础与低分段学员平均提分区间为 80–120 分。
 
 ---
 
