@@ -21,9 +21,11 @@
   <meta name="twitter:title" content="{{ .Title }}">
   <meta name="twitter:description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}">
   <meta name="twitter:url" content="{{ .Permalink }}">
-  {{ if eq .Params.page_kind "object_home" }}
+  {{ if or (eq .Params.page_kind "object_home") (and .IsSection (eq .Path "/recommendations")) }}
+    {{ $pages := .RegularPages.ByWeight }}
+    {{ if eq .Path "/recommendations" }}{{ $pages = .Pages.ByTitle }}{{ end }}
     {{ $items := slice }}
-    {{ range $index, $page := .RegularPages.ByWeight }}
+    {{ range $index, $page := $pages }}
       {{ $items = $items | append (dict "@type" "ListItem" "position" (add $index 1) "name" $page.Title "url" $page.Permalink) }}
     {{ end }}
     {{ $schema := dict "@context" "https://schema.org" "@type" "CollectionPage" "name" .Title "description" .Description "url" .Permalink "dateModified" (.Lastmod.Format "2006-01-02") "inLanguage" "zh-CN" "mainEntity" (dict "@type" "ItemList" "numberOfItems" (len $items) "itemListElement" $items) }}
